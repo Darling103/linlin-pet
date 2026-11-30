@@ -92,6 +92,7 @@ public class PetView extends View {
         cv.drawOval(new RectF(left + dw * 0.12f, top + dh * 0.93f,
                 left + dw * 0.88f, top + dh * 0.99f), paint);
 
+        paint.setColor(0xFFFFFFFF);
         dst.set(left, top, left + dw, top + dh);
         cv.drawBitmap(sprite, null, dst, paint);
 
